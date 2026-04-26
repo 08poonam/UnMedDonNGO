@@ -1,0 +1,48 @@
+*{
+	margin:0; padding: 0;
+	box-sizing: border-box;
+	font-family: 'Josefin Sans',Sans-serif;
+}
+
+header{
+	width: 100%;
+	height: 100vh;
+	background-image: url('../images/HelpHand.png');
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+}
+.main-header{
+	width: 100%;
+	height: 100px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.main-header .logo img{
+	width: 250px;
+	height: 70px;
+	padding-left: 60px;
+}
+
+.main-header nav{
+	width: 550px;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.main-header nav a{
+	text-decoration: none;
+	color: black;
+	text-transform: uppercase;
+}
+
+
+.text1 p{
+	padding-top: 260px;
+	text-align: center;
+	font-size: 25px;
+	text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+	color: #fff;
+}
